@@ -1,0 +1,6 @@
+[
+  { "name": "1-start.png", "query": "?shot=start&seed=1" },
+  { "name": "2-grow.png", "query": "?shot=grow&seed=1" },
+  { "name": "3-harvest.png", "query": "?shot=harvest&seed=1" },
+  { "name": "4-end.png", "query": "?shot=end&seed=1" }
+]
